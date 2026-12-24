@@ -2,7 +2,7 @@
 印刷用スタイル
 ****************************/
 
-/*非表示設定*/
+/*非表示設宁E/
 #header,
 nav,
 #breadcrumb,
@@ -28,7 +28,7 @@ section#under-entry-body,
   display: none !important;
 }
 
-/*コンテナの幅の設定*/
+/*コンチE��の幁E�E設宁E/
 #header, #header-in, #navi, #navi-in, #body-in, #footer-in{
   width: auto !important;
 }
@@ -41,7 +41,7 @@ section#under-entry-body,
   float: none;
 }
 
-/*見出しの余分な部分をリセット*/
+/*見�Eし�E余�Eな部刁E��リセチE��*/
 h1,
 h2,
 h3,
@@ -55,7 +55,7 @@ h6{
   border-width: 0 !important;
 }
 
-/*文字の大きさ*/
+/*斁E���E大きさ*/
 body,
 .article {
     font-size: 11pt;
@@ -78,7 +78,7 @@ body,
   font-size: 14pt;
 }
 
-/*引用のマージン対策*/
+/*引用のマ�Eジン対筁E/
 blockquote{
   margin-left: 0 !important;
   margin-right: 0 !important;

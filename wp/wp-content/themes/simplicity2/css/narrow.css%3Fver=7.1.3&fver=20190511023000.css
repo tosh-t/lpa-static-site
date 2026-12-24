@@ -1,5 +1,5 @@
 /************************************
-** 解像度639px以下のスタイル
+** 解像度639px以下�Eスタイル
 ************************************/
 @media screen and (max-width:639px){
   div#main{
@@ -82,7 +82,7 @@
     margin-right: 5px;
   }
 
-  /* ページャー＆ページリンク */
+  /* ペ�Eジャー�E�E�Eージリンク */
   a.page-numbers,
   .pager .current,
   .page-link span,
@@ -126,7 +126,7 @@
     padding: 15px;
   }
 
-  /*ポストページナビ*/
+  /*ポスト�Eージナビ*/
   #prev-next{text-align:center;}
 
   #prev-next #prev img,
@@ -139,7 +139,7 @@
     margin: 0;
   }
 
-  /*AndroidHTML対応用の設定*/
+  /*AndroidHTML対応用の設宁E/
   .bookmarklet.androidhtml > div {
       margin-left: 0;
   }
@@ -236,7 +236,7 @@
   }
 
   /************************************
-  ** ウィジェットのモバイル用調整
+  ** ウィジェチE��のモバイル用調整
   ************************************/
   #sidebar .widget_categories li,
   #sidebar .widget_display_forums li,
@@ -265,7 +265,7 @@
 }
 
 /***********************************
- エントリーカードのモバイル表示
+ エントリーカード�Eモバイル表示
  ***********************************/
 @media screen and (max-width:500px){
   .entry-card h2,
@@ -307,7 +307,7 @@
     margin-bottom: 23px;
   }
 
-  /* 本文抜粋の調整 */
+  /* 本斁E��粋�E調整 */
   .entry-card .entry-snippet,
   .related-entry .related-entry-snippet,
   .entry-card .admin-pv,
@@ -316,7 +316,7 @@
     line-height: 130%;
     margin-bottom: 5px;
   }
-  /* 「続きを読む」の調整 */
+  /* 「続きを読む」�E調整 */
   .entry-card .entry-read a,
   .related-entry .related-entry-read a {
     font-size: 80%;
@@ -326,10 +326,8 @@
 }
 
 /***********************************
- モバイルへのサムネイルカードの一覧性を上げる
- ダメだったら元に戻しやすいようにあえて
- max-width:359pxを分けて書く
- ***********************************/
+ モバイルへのサムネイルカード�E一覧性を上げめE ダメだったら允E��戻しやすいようにあえて
+ max-width:359pxを�Eけて書ぁE ***********************************/
 @media screen and (max-width:359px){
   /* 記事タイトルfont調整 */
 /*  .entry-card h2,
@@ -352,7 +350,7 @@
     margin-top: 5px;
   }
 
-  /* meta情報の回込み解除 */
+  /* meta惁E��の回込み解除 */
   .entry-card .post-meta{
     margin: 1px auto 5px;
     margin-top: 9px;
@@ -364,7 +362,7 @@
     margin-left: 0;
   }
 
-  /* 本文抜粋の調整 */
+  /* 本斁E��粋�E調整 */
   .entry-card .entry-snippet,
   .related-entry .related-entry-snippet,
   .admin-pv {
@@ -385,7 +383,7 @@
 }
 
 /************************************
-** Facebookページを「いいね！」するエリアのスタイル
+** Facebookペ�Eジを「いぁE�E�E�」するエリアのスタイル
 ************************************/
 @media screen and (max-width: 639px){
   .article-like-body{
@@ -426,7 +424,7 @@
 }
 
 /***********************************
- 「サムネイル大」サイズを2列にする
+ 「サムネイル大」サイズめE列にする
  ***********************************/
 @media screen and (max-width: 699px){
 
@@ -477,8 +475,7 @@
   }
 }
 /***********************************
- 「サムネイル大」画面幅が狭い場合は1列
- ***********************************/
+ 「サムネイル大」画面幁E��狭ぁE��合�E1刁E ***********************************/
  @media screen and (max-width: 359px){
   #main .entry.entry-large-thumbnail,
   #main .entry.entry-tile{
@@ -502,8 +499,7 @@
 }
 
 /***********************************
- バイラルシェアボタンのレスポンシブ
- ***********************************/
+ バイラルシェアボタンのレスポンシチE ***********************************/
 @media screen and (max-width:540px){
   .sns-group-viral ul.snsb li a{
     font-size: 15px;

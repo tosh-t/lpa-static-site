@@ -1,8 +1,7 @@
 @charset "UTF-8";
 /*!
 Theme Name: Simplicity2
-Description: Simplicityの意味は、単純、簡単、簡素、質素です。飾り気のないカスタマイズの土台となれるようなテーマを目指して作りました。
-Theme URI: https://wp-simplicity.com/
+Description: Simplicityの意味は、単純、簡単、簡素、質素です。飾り気�EなぁE��スタマイズの土台となれるようなチE�Eマを目持E��て作りました、ETheme URI: https://wp-simplicity.com/
 Author: yhira
 Author URI: http://nelog.jp/
 Text Domain: simplicity2
@@ -13,8 +12,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 */
 
 /************************************
-** 基本設定（General Setting）
-************************************/
+** 基本設定！Eeneral Setting�E�E************************************/
 html, body {
   margin: 0;
   padding: 0;
@@ -43,7 +41,7 @@ main figure{
   line-height:170%;
 }
 
-/*記事・カテゴリ中の画像を要素内に収める*/
+/*記事�EカチE��リ中の画像を要素冁E��収めめE/
 .article img,
 .category-description img,
 .wp-caption,
@@ -63,8 +61,7 @@ main figure{
 }
 
 /************************************
-** 見出し（H1-6）
-************************************/
+** 見�Eし！E1-6�E�E************************************/
 h1, h2, h3, h4, h5, h6{
   line-height:130%;
   color:#333;
@@ -177,8 +174,7 @@ a:hover {
 
 
 /************************************
-** 引用（blockquote）
-************************************/
+** 引用�E�Elockquote�E�E************************************/
 blockquote {
   background: none repeat scroll 0 0 rgba(245, 245, 245, 0.8);
   border: 1px solid #FFFFFF;
@@ -190,7 +186,7 @@ blockquote {
 
 blockquote:before {
   color: #C8C8C8;
-  content: "“";
+  content: " E;
   font-family: serif;
   font-size: 600%;
   left: 0;
@@ -201,7 +197,7 @@ blockquote:before {
 
 blockquote:after {
   color: #C8C8C8;
-  content: "”";
+  content: " E;
   font-family: serif;
   font-size: 600%;
   line-height: 0;
@@ -210,7 +206,7 @@ blockquote:after {
   bottom: -16px;
 }
 
-/* Internet Explorer11のみに適用したい設定 */
+/* Internet Explorer11のみに適用したぁE��宁E*/
 @media screen and (min-width:0\0) {
   *::-ms-backdrop, blockquote:before { left:  -55px; }
   *::-ms-backdrop, blockquote:after  { right: -55px; }
@@ -219,8 +215,7 @@ blockquote:after {
 
 
 /************************************
-** リスト（List）
-************************************/
+** リスト！Eist�E�E************************************/
 ul,ol {
 }
 
@@ -239,8 +234,7 @@ dd{
 }
 
 /************************************
-** テーブル（Table）
-************************************/
+** チE�Eブル�E�Eable�E�E************************************/
 .article table{
   border-collapse: collapse;
   margin: 15px 0;
@@ -288,8 +282,7 @@ dd{
 }
 
 /************************************
-** その他（Other）
-************************************/
+** そ�E他！Ether�E�E************************************/
 pre {
   background-color:#eee;
   border:1px solid #ccc;
@@ -335,8 +328,7 @@ hr.sep {
 }
 
 /************************************
-** レイアウト（Layout）
-************************************/
+** レイアウト！Eayout�E�E************************************/
 #container {
   padding:0;
   margin: 0 auto;
@@ -445,8 +437,7 @@ hr.sep {
 }
 
 /************************************
-** グローバルナビメニュー（menu）
-************************************/
+** グローバルナビメニュー�E�Eenu�E�E************************************/
 #navi ul{
   position: relative;
   clear: both;
@@ -564,8 +555,7 @@ hr.sep {
 }
 
 /************************************
-** サーチフォーム（Search Form）
-************************************/
+** サーチフォーム�E�Eearch Form�E�E************************************/
 #searchform{
   position: relative;
   margin-top: 25px;
@@ -586,8 +576,7 @@ hr.sep {
   width: 30px;
   height: 26px;
   border: none;
-  /* 画像をBase64にするためコメントアウト
-  background: url("images/search.png") no-repeat 50% 50%; */
+  /* 画像をBase64にするためコメントアウチE  background: url("images/search.png") no-repeat 50% 50%; */
   background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAVCAYAAABG1c6oAAAEIklEQVR42pWVe0xTVxzHf22hFWiBUKjLEiTOjODGq4ArJJiYBV+gWy3YBoegWZysOgsVKYNC8IGhsMIYCLLqRKRkRdwEp4wR/yCZgwbHa8bwCH9sQkt5lceGIax0v3PDJd7MZaHJL72555zP+f6eF5xOJ3R1d4Pp7l342mAAbUEBp/DixagDBw/mh0dGdmzbvv25f0DA88CgoA5FcnLx9draWOXZs7xinQ5WVlZoIxzKGMDb9fXCdKUy21ckWgZcep0JfX2dCL5WVl4udDgcsLq6SuzfwJYHDzyzc3Lagc3eOMwXCJzePj6zAm9vmwefvwYs1sbap0rlT9PT0z52ux3QmMBfe3vhUlHRdXozOfhOcHBfTGzspYTDh5Mk0dHxkRJJQXBoqPlVtedUqrrBwUFWT08PE/j9/fu7PVANrSD52DFjXn7+W1ESCezdvx8ioqIgLCICLmg0b2So1d+gckotb8sWp8lkSjCbzUzgUYWihYBY6K44MnKipbVVoMrMhJDw8A3g20FBgPEF6+Skqywp6TvW+uXxCQmdCHRhAN8NCZmi3VBnZdUUl5QAxhPSTp6EuH37IBTBpxFWUFgIDY2NcFWnO04UEtsRGDhfWVXlzQDiy0V6A8IufJ6XB5eLioCAP5BK4YhMBt+aTHCrrg4MN25A/Z07UkqAi4tTKBLNvx8XJ2QAQ8LCbHQysjWarwYGBqCishJKSksB3YO0EycgV6sFU1MT6PAStFRaQODOnXbDzZs+DGCSXP6IBmIifrdYLPyq6moKeCQxEY6npsJnKhU0Ya1mqtXwSXp6K51AqUzW2W02cxjA5nv39vI9PddIDbI4HOdHKSmG8ooKry/0ejZRmJqWBpnnz7OMjY1eyjNnqnlubg7AfTx39zV9WdmBX7q6mFl+1NYGObm5Dex1IAGHicW9eVptVvyhQ7uOyuW7Pj516nR0TEwvdSnGjsvjOc5lZBhJu6JCJnBkZATGxsbc5ApFm6urq+PVAvfw9CRGINQ7DpdLlRf2+fSkzeY7YbHAHy9eMIFDQ0OU/fbsGV+amKjbFhAwxVkHoGuU0Ze48HhONq75+vn99cPDh/KXy8uwuLj4eiDpaZKMLI3mQ3T1y/diYjowTo8R8nj3nj0d2C3DFBQ7hPxjdVhHR0d3WK3W/waW6vWA4wkw2KQWBeiuFwK9rtXU8Pv6+iRv+vv/iaGglFJtmpLSOT4+zv1f4OUrV0iiwF0gADxMipzaW1Nbq0UgiSXlOnluMBqzNw0knfM3zr2ep0/dsL+pqeO67nqoWDyxKSD5NTU3w89PnsCP7e2kY2QERBvOy5ebAvb398Pc3BzYpqZgZmYG7PPzXBxjDTi9Z4VC4SxOIcOmgDabDZaWlmBhYYGUCHlm47dHL9q6ddhPJBrGCXWVBv4DYbnuWKzr2fcAAAAASUVORK5CYII=") no-repeat 50% 50%;
   z-index:0;
   top:3px;
@@ -596,15 +585,14 @@ hr.sep {
 }
 
 /************************************
-** メインカラム（#main、記事、固定ページなど）
-************************************/
+** メインカラム�E�Emain、記事、固定�Eージなど�E�E************************************/
 #main .post,
 #main .page{
   margin-bottom: 59px;
 }
 
 .sticky{
-  /* 先頭固定ポストのスタイル */
+  /* 先頭固定�Eスト�Eスタイル */
 }
 
 .post-meta{
@@ -646,7 +634,7 @@ hr.sep {
   margin-top: 15px;
 }
 
-/*タグが入っていない場合は非表示*/
+/*タグが�EってぁE��ぁE��合�E非表示*/
 #list .post .footer-post-meta:empty,
 #list .post .footer-post-meta .post-tag:empty{
   display: none;
@@ -658,8 +646,7 @@ hr.sep {
 }*/
 
 /************************************
-** index.phpのリスト
-************************************/
+** index.phpのリスチE************************************/
 #main .entry{
   clear:both;
   margin-bottom:40px;
@@ -820,8 +807,7 @@ img.alignleft {
 }
 
 /************************************
-** パンくずリスト（Breadcrumb）
-************************************/
+** パンくずリスト！Ereadcrumb�E�E************************************/
 #breadcrumb{
   margin-bottom: 20px;
   color:#777;
@@ -841,7 +827,7 @@ div#breadcrumb div {
   color:#777;
 }
 
-/*以下のパンくずスタイルは、いずれ削除*/
+/*以下�Eパンくずスタイルは、いずれ削除*/
 #breadcrumb ul{
   margin:0;
   padding:0;
@@ -863,7 +849,7 @@ div#breadcrumb div {
 
 
 /************************************
-** 前の記事へ、次の記事へ
+** 前�E記事へ、次の記事へ
 ************************************/
 .navigation{
   clear: both;
@@ -906,7 +892,7 @@ div#breadcrumb div {
 }
 
 /************************************
-** ページャー、ページナビゲーション
+** ペ�Eジャー、�Eージナビゲーション
 ************************************/
 .pager{
   margin: 3em 0;
@@ -940,7 +926,7 @@ a.page-numbers,
 }
 
 /************************************
-** 記事分割時のページナビゲーション
+** 記事�E割時�Eペ�Eジナビゲーション
 ************************************/
 .page-link{
   margin: 3em 0;
@@ -979,8 +965,7 @@ a.page-numbers,
 }
 
 /************************************
-** 関連記事（Relation）
-************************************/
+** 関連記事！Eelation�E�E************************************/
 .related-entry{
   line-height:150%;
   margin-bottom:20px;
@@ -1013,7 +998,7 @@ a.page-numbers,
   display: block;
 }
 
-/*関連記事のサムネイル表示*/
+/*関連記事�Eサムネイル表示*/
 .related-entry-thumbnail img{
   width: 200px;
   height: 200px;
@@ -1046,8 +1031,7 @@ a.page-numbers,
 }
 
 /************************************
-** 関連記事サムネイル（Relation）
-************************************/
+** 関連記事サムネイル�E�Eelation�E�E************************************/
 
 .related-entry-thumbnail{
   width:200px;
@@ -1074,8 +1058,7 @@ a.page-numbers,
 }
 
 /************************************
-** コメントエリア（Comments Area）
-************************************/
+** コメントエリア�E�Eomments Area�E�E************************************/
 #comment-area ol,
 #comment-area ul{
   list-style:none;
@@ -1123,7 +1106,7 @@ span.small{
 }
 
 .bypostauthor{
-  /* 記事投稿者のコメントのスタイル */
+  /* 記事投稿老E�Eコメント�Eスタイル */
 }
 
 .children{
@@ -1144,8 +1127,7 @@ span.small{
 }
 
 /************************************
-** 入力フォーム（Form）
-************************************/
+** 入力フォーム�E�Eorm�E�E************************************/
 input[type="text"],
 input[type="url"],
 input[type="password"],
@@ -1260,7 +1242,7 @@ input[type="button"]:active {
 }*/
 
 /************************************
-** サイドバー（Sidebar）・ウィジェットなど
+** サイドバー�E�Eidebar�E��EウィジェチE��など
 ************************************/
 #sidebar h3{
   margin-bottom: 10px;
@@ -1342,8 +1324,7 @@ input[type="button"]:active {
 }
 
 /************************************
-** 新着記事・人気記事（new, pupular）
-************************************/
+** 新着記事�E人気記事！Eew, pupular�E�E************************************/
 .widget_new_entries,
 .widget_new_popular,
 .widget_popular_ranking{
@@ -1398,8 +1379,7 @@ span.wpp-views{
 }
 
 /************************************
-** 新着記事・人気記事（拡張）
-************************************/
+** 新着記事�E人気記事（拡張�E�E************************************/
 .widget_new_entries .new-entrys-large .new-entry,
 .widget_new_popular .popular-entrys-large .popular-entry,
 .widget_new_popular .new-entrys-large .new-entry,
@@ -1410,7 +1390,7 @@ span.wpp-views{
   line-height:120%;
   position:relative;
   display:block;
-  max-width: 440px;/*これを書いておかないと、タイトル部分がはみ出す*/
+  max-width: 440px;/*これを書ぁE��おかなぁE��、タイトル部刁E��はみ出ぁE/
   overflow: visible;
 }
 
@@ -1426,7 +1406,7 @@ span.wpp-views{
   display:block;
   margin-bottom:5px;
   min-height: 180px;
-  max-width: 440px;/*iPhone6は幅が414pxなのでそれより大きく*/
+  max-width: 440px;/*iPhone6は幁E��414pxなのでそれより大きく*/
   max-height: 240px;
   height: auto;
 }
@@ -1446,8 +1426,7 @@ span.wpp-views{
   bottom:0;
   left:0;
   right:0;
-  /* 画像をBase64にするためコメントアウト
-  background: url("images/black-transparent.png") repeat scroll 0 0 transparent; */
+  /* 画像をBase64にするためコメントアウチE  background: url("images/black-transparent.png") repeat scroll 0 0 transparent; */
   background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyAQMAAAAk8RryAAAAA1BMVEUAAACnej3aAAAAAXRSTlOZyTXzhgAAAA1JREFUGNNjGAWDCgAAAZAAAXtlmk8AAAAASUVORK5CYII=") repeat scroll 0 0 transparent;
 /*  opacity:0.7;
   background-color:#333;*/
@@ -1470,8 +1449,7 @@ span.wpp-views{
 
 .widget_new_popular .popular-entrys-large-on .wpp-list li span.wpp-views,
 .widget_popular_ranking .popular-entrys-large-on .wpp-list li span.wpp-views {
-  /* 画像をBase64にするためコメントアウト
-  background: url("images/black-transparent.png") repeat scroll 0 0 transparent; */
+  /* 画像をBase64にするためコメントアウチE  background: url("images/black-transparent.png") repeat scroll 0 0 transparent; */
   background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyAQMAAAAk8RryAAAAA1BMVEUAAACnej3aAAAAAXRSTlOZyTXzhgAAAA1JREFUGNNjGAWDCgAAAZAAAXtlmk8AAAAASUVORK5CYII=") repeat scroll 0 0 transparent;
   color:#fff;
   opacity:1;
@@ -1558,8 +1536,7 @@ span.wpp-views{
 
 
 /************************************
-** TOPへ戻るボタン（Go to top）
-************************************/
+** TOPへ戻る�Eタン�E�Eo to top�E�E************************************/
 #page-top{
   position:fixed;
   display:none;
@@ -1582,8 +1559,7 @@ span.wpp-views{
 
 
 /************************************
-** 広告（ads）
-************************************/
+** 庁E���E�Eds�E�E************************************/
 .ad-space{
   margin: 30px 0;
   clear:both;
@@ -1630,8 +1606,7 @@ span.wpp-views{
 }
 
 /************************************
-** 非表示にするものまとめ
-************************************/
+** 非表示にするも�EまとめE************************************/
 .widget-ad,
 .widget-over-article-title,
 .widget-under-article-title,
@@ -1677,8 +1652,7 @@ span.wpp-views{
 }
 
 /************************************
-** サムネイルつきポストナビ
-************************************/
+** サムネイルつき�EストナチE************************************/
 #prev-next{
   width:100%;
   margin: 36px 0 24px;
@@ -1757,7 +1731,7 @@ border-right:#ddd 1px solid;
   transform: translate(-50%, -50%);
 }
 
-/*IE10以降に適用されるCSSハック（一応）*/
+/*IE10以降に適用されるCSSハック�E�一応！E/
 @media all and (-ms-high-contrast:none){
   #prev-next-home span{
     margin-top: 50px;
@@ -1787,8 +1761,7 @@ border-right:#ddd 1px solid;
 
 
 /************************************
-** モバイルモーダルメニュー（animatedModal.js）
-************************************/
+** モバイルモーダルメニュー�E�EnimatedModal.js�E�E************************************/
 #animatedModal a{
   color: #fff;
   text-decoration: none;
@@ -1841,19 +1814,19 @@ border-right:#ddd 1px solid;
   display: none;
 }
 
-/*トップへ戻る画像の背景*/
+/*トップへ戻る画像�E背景*/
 #page-top a.move-page-top-image{
   background-color: transparent;
 }
 
-/*Firefoxの不具合？対策*/
+/*Firefoxの不�E合？対筁E/
 div.vdh-mask{
   display: none;
 }
 
 
 /************************************
-** Alt属性値を画像ホバー時にキャプション表示する
+** Alt属性値を画像�Eバ�E時にキャプション表示する
 ************************************/
 .imgs-wrap{
   margin: 16px 0;
@@ -1956,7 +1929,7 @@ div.vdh-mask{
 
 
 /************************************
-** Facebookページを「いいね！」するエリアのスタイル
+** Facebookペ�Eジを「いぁE�E�E�」するエリアのスタイル
 ************************************/
 div.fb-like-mobile{
   display: none;
@@ -2053,8 +2026,7 @@ div.fb-like-mobile{
 
 
 /************************************
-** Facebookページを「いいね！」するエリアのスタイル（サイドバーの時）
-************************************/
+** Facebookペ�Eジを「いぁE�E�E�」するエリアのスタイル�E�サイドバーの時！E************************************/
 #sidebar .article-like-body::after{
   display: none;
 }
@@ -2088,8 +2060,7 @@ div.fb-like-mobile{
 ************************************/
 
 /************************************
-** 購読者数つきFeedlyボタン（縦型）
-************************************/
+** 購読老E��つきFeedlyボタン�E�縦型！E************************************/
 #feedly-followers {
     display: block;
 }
@@ -2104,7 +2075,7 @@ div.fb-like-mobile{
     border:none;
 }
 
-/* 購読者数の表示部分 */
+/* 購読老E��の表示部刁E*/
 #feedly-count {
   margin:0 auto 6px auto;
   width: 62px;
@@ -2126,7 +2097,7 @@ div.fb-like-mobile{
   text-decoration:none;
 }
 
-/* 購読者数吹き出し部分 */
+/* 購読老E��吹き�Eし部刁E*/
 .fdly-count:after,
 .fdly-count:before {
   border: solid transparent;
@@ -2148,8 +2119,7 @@ div.fb-like-mobile{
 }
 
 /************************************
-** 購読者数つきFeedlyボタン（横型）
-************************************/
+** 購読老E��つきFeedlyボタン�E�横型！E************************************/
 .feedly-btn-horizontal img#feedly-follow{
   width:60px;
   height:20px;
@@ -2207,7 +2177,7 @@ div.fb-like-mobile{
 }
 
 /************************************
-** ブログカードのスタイル
+** ブログカード�Eスタイル
 ************************************/
 .blog-card{
   margin: 20px 0;
@@ -2350,8 +2320,7 @@ div.fb-like-mobile{
 
 
 /***********************************
- ブログカード（幅が狭い場合）
- ***********************************/
+ ブログカード（幁E��狭ぁE��合！E ***********************************/
 @media screen and (max-width: 560px){
   .article .blog-card,
   .article .entry-content .hover-card{
@@ -2391,7 +2360,7 @@ div.fb-like-mobile{
 }
 
 
-/* IE10以降 */
+/* IE10以陁E*/
 /*@media all and (-ms-high-contrast:none){
   .blog-card-favicon {
     display:none;
@@ -2421,8 +2390,7 @@ div.fb-like-mobile{
 
 
 /************************************
-** SNSに関するスタイルシートの設定
-************************************/
+** SNSに関するスタイルシート�E設宁E************************************/
 
 /************************************
 ** SNSシェアボタン
@@ -2575,7 +2543,7 @@ img.evernote-btn-img-mini{
 }
 
 /************************************
-** SNSページフォロー
+** SNSペ�Eジフォロー
 ************************************/
 .sns-follow-msg{
   margin: 8px 0 0 0;
@@ -2627,12 +2595,12 @@ ul.snsp li.push7-page a{
   position: relative;
 }*/
 
-/*Facebookコメント欄が表示されない不具合修正*/
+/*Facebookコメント欁E��表示されなぁE���E合修正*/
 .fb-like iframe {
     max-width: none;
 }
 
-/*アイコフォントの大きさ*/
+/*アイコフォント�E大きさ*/
 ul.snsp li {
   display: inline-block;
   margin-right: 5px;
@@ -2653,7 +2621,7 @@ ul.snsp li a span {
   color: #fff;
 }
 
-/*feedly、LINEアイコンは自作なので少し大きかったので調整*/
+/*feedly、LINEアイコンは自作なので少し大きかった�Eで調整*/
 ul.snsp li a span.icon-feedly-square,
 ul.snsp li a span.icon-line-square,
 ul.snsp li a span.icon-push7-square,
@@ -2728,7 +2696,7 @@ ul.snsp li.feedly-page a img{
 }
 
 /************************************
-** シェアバー
+** シェアバ�E
 ************************************/
 #sharebar {
   background: none repeat scroll 0 0 #FFFFFF;
@@ -2767,7 +2735,7 @@ ul.snsp li.feedly-page a img{
 }
 
 /************************************
-** 自作のバルーンシェアボタン
+** 自作�Eバルーンシェアボタン
 ************************************/
 .balloon-btn-set{
   display:block;
@@ -2934,8 +2902,7 @@ a.comments-balloon-btn-link .fa-comment{position: relative;top:-3px;}
 }
 
 /************************************
-** Google FontsのBoogalooをダウンロードしたものの呼び出し
-************************************/
+** Google FontsのBoogalooをダウンロードしたものの呼び出ぁE************************************/
 /*@font-face{
   font-family: Boogaloo;
   src:url('webfonts/boogaloo/Boogaloo-Regular.ttf');
@@ -3030,8 +2997,7 @@ a.comments-balloon-btn-link .fa-comment{position: relative;top:-3px;}
 }
 
 /************************************
-** バイラルボタン（シェアバー）
-************************************/
+** バイラルボタン�E�シェアバ�E�E�E************************************/
 #sharebar .sns-group-viral ul.snsb li{
   width: 100%;
 }
@@ -3050,9 +3016,9 @@ a.comments-balloon-btn-link .fa-comment{position: relative;top:-3px;}
 img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll}.aspect-ratio{height:0;padding-top:56.25%;position:relative}.aspect-ratio--object{bottom:0;height:100%;left:0;position:absolute;right:0;top:0;width:100%;z-index:100}
 
 /************************************
-** 外部パーツ微調整
+** 外部パ�EチE��調整
 ************************************/
-/*外部パーツの微調整など*/
+/*外部パ�EチE�E微調整など*/
 /*SimplicityでbbPressのスタイルを整える*/
 .bbp-breadcrumb-home,
 .bbp-breadcrumb-home+.bbp-breadcrumb-sep,
@@ -3173,14 +3139,14 @@ img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll
   position: relative;
 }
 
-/*カテゴリ・アーカイブウィジェットをドロップダウンにしたときラベルを表示しない*/
+/*カチE��リ・アーカイブウィジェチE��をドロチE�Eダウンにしたときラベルを表示しなぁE/
 .widget_categories label.screen-reader-text,
 .widget_archive label.screen-reader-text{
   display: none;
 }
 
 /************************************
-** レスポンシブページネーション
+** レスポンシブ�Eージネ�Eション
 ************************************/
 .pagination{
   list-style-type: none;
@@ -3310,7 +3276,7 @@ img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll
 }
 
 /***********************
-* 旧Twitterボタンのような見た目を再現
+* 旧Twitterボタンのような見た目を�E現
 ***********************/
 .twitter-balloon-btn-defalt .balloon-btn-set {
   display:block;
@@ -3350,7 +3316,7 @@ img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll
 }
 
 /************************************
-** アイキャッチ
+** アイキャチE��
 ************************************/
 .eye-catch{
   line-height: 100%;
@@ -3363,7 +3329,7 @@ img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll
 
 
 /************************************
-** 折り畳みアーカイブウィジェット
+** 折り畳みアーカイブウィジェチE��
 ************************************/
 .widget_archive a.year{
   cursor: pointer;
@@ -3380,7 +3346,7 @@ img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll
   margin-bottom: 0;
 }
 
-/*PageSpeed Insightsのユーザーエクスペリエンス対策*/
+/*PageSpeed Insightsのユーザーエクスペリエンス対筁E/
 @media screen and (max-width:639px){
   #sidebar .widget_archive ul.years li a{
     margin-bottom: 8px;
@@ -3481,7 +3447,7 @@ img,canvas,iframe,video,svg{max-width:100%}.overflow-container{overflow-y:scroll
 }
 
 /************************************
-** 最近のコメントウィジェットのスタイル
+** 最近�EコメントウィジェチE��のスタイル
 ************************************/
 dl.recent-comments {
   width:100%;
@@ -3516,8 +3482,7 @@ dl.recent-comments dd .recent-comment-content{
 }
 
 /************************************
-** ホバーカードの設定
-************************************/
+** ホバーカード�E設宁E************************************/
 .hover-card{
   text-decoration: none;
   display: block;
@@ -3534,7 +3499,7 @@ dl.recent-comments dd .recent-comment-content{
   margin: 20px;
 }
 
-/*ホバーカード内に幅いっぱいにする*/
+/*ホバーカード�Eに幁E��っぱぁE��する*/
 .hover-blog-card-wide .blog-card-wide {
   width: auto;
   margin: 0;
@@ -3582,7 +3547,7 @@ dl.recent-comments dd .recent-comment-content{
 }
 
 /************************************
-** 人気ウィジェットをランキング
+** 人気ウィジェチE��をランキング
 ************************************/
 .ranking_list {
   counter-reset: wpp-ranking;
@@ -3613,7 +3578,7 @@ dl.recent-comments dd .recent-comment-content{
   font-size: 14px;
 }
 
-/*!動画の最大幅を指定する*/
+/*!動画の最大幁E��持E��すめE/
 .video-container{
   max-width:640px;
   position: relative;

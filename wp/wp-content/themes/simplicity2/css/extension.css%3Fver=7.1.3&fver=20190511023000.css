@@ -1,4 +1,4 @@
-/*拡張クラスを追加するスタイルシート*/
+/*拡張クラスを追加するスタイルシーチE/
 .sankou,
 .sanko,
 .reffer,
@@ -19,7 +19,7 @@
 .ref-brown{background-color: #795548;}
 .ref-grey{background-color: #9E9E9E;}
 
-/*太字*/
+/*太孁E/
 .bold{
   font-weight:bold;
 }
@@ -40,22 +40,22 @@
   border-bottom: 2px solid red;
 }
 
-/*マーカーの黄色のような色*/
+/*マ�Eカーの黁E��のような色*/
 .marker{
   background-color:#FF9;
 }
 
-/*下半分のマーカー色（km）*/
+/*下半刁E�Eマ�Eカー色�E�Em�E�E/
 .marker-under{
   background: linear-gradient(transparent 60%, #ffff66 60%);
 }
 
-/*打ち消し線*/
+/*打ち消し緁E/
 .strike{
   text-decoration: line-through;
 }
 
-/*キーボードキーのスタイル*/
+/*キーボ�Eドキーのスタイル*/
 .keyboard-key {
   background-color: #f9f9f9;
   background-image: -moz-linear-gradient(center top , #eee, #f9f9f9, #eee);
@@ -67,7 +67,7 @@
   padding: 1px 3px;
 }
 
-/*ブートストラップのインフォメーションライクな囲みが表示される*/
+/*ブ�EトストラチE�Eのインフォメーションライクな囲みが表示されめE/
 .sp-primary {
   background-color: #428BCA;
   color: #FFFFFF;
@@ -76,7 +76,7 @@
   margin-bottom:20px;
 }
 
-/*サクセスメッセージ*/
+/*サクセスメチE��ージ*/
 .sp-success {
   background-color: #DFF0D8;
   border-color: #D6E9C6;
@@ -85,7 +85,7 @@
   margin-bottom:20px;
 }
 
-/*インフォメッセージ*/
+/*インフォメチE��ージ*/
 .sp-info {
   background-color: #D9EDF7;
   border-color: #BCE8F1;
@@ -94,7 +94,7 @@
   margin-bottom:20px;
 }
 
-/*注意メッセージ*/
+/*注意メチE��ージ*/
 .sp-warning {
   background-color: #FCF8E3;
   padding:15px;
@@ -103,7 +103,7 @@
   border-color: #FAEBCC;
 }
 
-/*警告メッセージ*/
+/*警告メチE��ージ*/
 .sp-danger {
   background-color: #F2DEDE;
   border-color: #EBCCD1;
@@ -113,8 +113,7 @@
 }
 
 /*******************************
-* 左からの吹き出し
-********************************/
+* 左からの吹き�EぁE********************************/
 .left_balloon,
 .left-balloon {
     position: relative;
@@ -157,8 +156,7 @@
 }
 
 /*******************************
-* 右からの吹き出し
-********************************/
+* 右からの吹き�EぁE********************************/
 .right_balloon,
 .right-balloon {
     position: relative;
@@ -210,7 +208,7 @@
 }
 
 /*******************************
-* LINEの背景っぽいもの
+* LINEの背景っぽぁE��の
 ********************************/
 .line_back,
 .line-back{
@@ -220,8 +218,7 @@
 }
 
 /*******************************
-* 補足説明
-********************************/
+* 補足説昁E********************************/
 .information,
 .question,
 .alert{
@@ -279,7 +276,7 @@
 }
 
 /*******************************
-* 続きはWEBで的な検索ボックス
+* 続きはWEBで皁E��検索ボックス
 ********************************/
 .search-form{
   margin: 3em 0;
@@ -413,7 +410,7 @@
 .btn-arrow-circle-o-right:before{content: "\f18e";}
 .btn-caret-square-o-right:before{content: "\f152";}
 
-/*メインカランの2カラム化*/
+/*メインカランの2カラム匁E/
 .half-half{
 }
 .half-l,

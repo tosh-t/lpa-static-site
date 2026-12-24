@@ -4,7 +4,7 @@
 /************************************
 ** video
 ************************************/
-/*動画の最大幅を指定する*/
+/*動画の最大幁E��持E��すめE/
 .video-container,
 .instagram-container,
 .facebook-container{
@@ -40,7 +40,7 @@
   overflow: hidden;
 }
 
-/*動画を囲んでいるdiv目一杯に広げる*/
+/*動画を囲んでぁE��div目一杯に庁E��めE/
 .video iframe,
 .video object,
 .video embed,
@@ -57,7 +57,7 @@
   height: 100%;
 }
 
-/*Twitterビデオの最小幅を上書き変更*/
+/*Twitterビデオの最小幁E��上書き変更*/
 .twitter-video {
   min-width: 200px !important;
 }
@@ -66,12 +66,12 @@
   max-width: 100%;
 }
 
-/* instagram埋め込みスタイルの不具合修正 */
+/* instagram埋め込みスタイルの不�E合修正 */
 .instagram-media {
   position: static !important;
 }
 
-/* Gutenbergのブロック埋め込みの不具合対応 */
+/* GutenbergのブロチE��埋め込みの不�E合対忁E*/
 #main .wp-block-embed__wrapper::before {
   display: none;
 }
